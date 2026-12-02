@@ -3,7 +3,7 @@
 <!-- Read by gametranslate.us every hour. Written by `python tools/lean.py progress`; do not edit by hand. -->
 
 - [x] 1. Reverse engineering
-- [ ] 2. Script extraction
+- [x] 2. Script extraction
 - [ ] 3. English font
 - [ ] 4. Batch translation — 9125 / 19199 lines
 - [ ] 5. Full draft
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: Set up project workspace, verified Disc 1 and Disc 2 parity, and built lossless text extractor with unified Gagharv glossary
+Note: Completed full script extraction and glossary unification with Legend of Heroes III and IV
 Updated: 2026-12-02
