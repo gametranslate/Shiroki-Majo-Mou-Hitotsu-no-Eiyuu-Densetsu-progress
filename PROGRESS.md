@@ -4,7 +4,7 @@
 
 - [x] 1. Reverse engineering
 - [x] 2. Script extraction
-- [ ] 3. English font
+- [x] 3. English font
 - [ ] 4. Batch translation — 9125 / 19199 lines
 - [ ] 5. Full draft
 - [ ] 6. QA pass 1
@@ -15,5 +15,5 @@
 - [ ] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: Completed full script extraction and glossary unification with Legend of Heroes III and IV
+Note: Implemented proportional English pixel font engine with drop shadows and verified live in emulator
 Updated: 2026-12-02
