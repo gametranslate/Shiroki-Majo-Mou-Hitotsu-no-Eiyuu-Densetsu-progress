@@ -12,8 +12,8 @@
 - [x] 8. QA pass 3
 - [x] 9. QA pass 4
 - [x] 10. Final 4-step audit
-- [ ] 11. Human QA
+- [x] 11. Human QA
 - [ ] 12. Packaging for release
 
-Note: The final 4-step check is done (22 more fixes). The patch now goes to human playtesters.
-Updated: 2026-12-02
+Note: Finished player QA fixes, portrait alignment, and five full audit passes across the entire script
+Updated: 2026-12-03
