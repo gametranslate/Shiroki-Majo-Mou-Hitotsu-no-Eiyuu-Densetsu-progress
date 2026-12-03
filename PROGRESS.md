@@ -13,7 +13,7 @@
 - [x] 9. QA pass 4
 - [x] 10. Final 4-step audit
 - [x] 11. Human QA
-- [ ] 12. Packaging for release
+- [x] 12. Packaging for release
 
-Note: Finished player QA fixes, portrait alignment, and five full audit passes across the entire script
+Note: Released English Patch v1.0 for Disc 1 and Disc 2 with complete walkthrough guide and showcase video
 Updated: 2026-12-03
