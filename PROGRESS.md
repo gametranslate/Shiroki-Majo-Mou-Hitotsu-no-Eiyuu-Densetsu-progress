@@ -15,5 +15,5 @@
 - [x] 11. Human QA
 - [x] 12. Packaging for release
 
-Note: Released English Patch v1.0 for Disc 1 and Disc 2 with complete walkthrough guide and showcase video
-Updated: 2026-12-03
+Note: 1 issue reported by playtesters is fixed; a new test build is ready for another round.
+Updated: 2026-12-13
