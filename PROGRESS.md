@@ -15,5 +15,5 @@
 - [x] 11. Human QA
 - [x] 12. Packaging for release
 
-Note: 1 issue reported by playtesters is fixed; a new test build is ready for another round.
-Updated: 2026-12-13
+Note: 2 issues reported by playtesters are fixed; a new test build is ready for another round.
+Updated: 2026-12-15
