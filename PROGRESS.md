@@ -5,7 +5,7 @@
 - [x] 1. Reverse engineering
 - [x] 2. Script extraction
 - [x] 3. English font
-- [x] 4. Batch translation — 19199 / 19199 lines
+- [x] 4. Batch translation — 19201 / 19201 lines
 - [x] 5. Full draft
 - [x] 6. QA pass 1
 - [x] 7. QA pass 2
@@ -15,5 +15,5 @@
 - [x] 11. Human QA
 - [x] 12. Packaging for release
 
-Note: 4 issues reported by playtesters are fixed; a new test build is ready for another round.
-Updated: 2026-12-17
+Note: 1 issue reported by playtesters is fixed; a new test build is ready for another round.
+Updated: 2026-12-19
